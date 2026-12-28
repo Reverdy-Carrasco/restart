@@ -1,0 +1,28 @@
+{
+  "about": "On the COM screen, SHIFT + COM, then SHIFT held for three seconds, restart the unit, behind the unit's own power-off countdown.",
+  "name": "restart",
+  "version": 3,
+  "interface": 1,
+  "build": "build_r1_restart",
+  "sources": [
+    "examples/restart/restart.cpp",
+    "examples/restart/restart_card.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [],
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null,
+  "card": {
+    "level": 4,
+    "frame": "restart_frame",
+    "pick": null,
+    "pictures": false,
+    "input": "restart_input",
+    "folders": [],
+    "asks": []
+  }
+}
