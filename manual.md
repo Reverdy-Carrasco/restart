@@ -1,16 +1,14 @@
 # restart
 
-Save your power switch: restart the unit from the COM screen.
+Save your power switch: hold `shift` and press `COM` twice to restart.
 
 ![The countdown: RESTART? release shift to abort](docs/images/countdown.png)
 
 ## Restart
 
-1. `shift` + `COM` opens the COM screen.
-2. Press `shift` + `COM` again. The countdown starts.
-3. Let go of `COM` and keep holding `shift` for three seconds.
-
-You can also hold `shift` all along and press `COM` twice.
+1. Hold `shift` and press `COM`: the COM screen opens.
+2. Press `COM` again: the countdown starts.
+3. Keep holding `shift` for three seconds.
 
 ## Cancel
 

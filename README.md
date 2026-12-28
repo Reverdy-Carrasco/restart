@@ -1,6 +1,6 @@
 # restart
 
-An [open-field](https://github.com/LaP0573/open-field) pack for the OP-1 Field (OS 1.7.3). Save your power switch: restart by holding SHIFT + COM from the SHIFT + COM screen.
+An [open-field](https://github.com/LaP0573/open-field) pack for the OP-1 Field (OS 1.7.3). Save your power switch: hold SHIFT and press COM twice to restart.
 
 ![The countdown: RESTART? RELEASE SHIFT TO ABORT](docs/images/countdown.png)
 
@@ -8,9 +8,9 @@ An [open-field](https://github.com/LaP0573/open-field) pack for the OP-1 Field (
 
 ## Use
 
-1. SHIFT + COM opens the COM screen.
-2. Press SHIFT + COM again. The countdown starts.
-3. Let go of COM and keep holding SHIFT for three seconds.
+1. Hold SHIFT and press COM: the COM screen opens.
+2. Press COM again: the countdown starts.
+3. Keep holding SHIFT for three seconds.
 
 Let go of SHIFT before the end to cancel.
 
