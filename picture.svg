@@ -5,5 +5,5 @@
 <path d="M4 88h112"/>
 <rect x="37" y="68" width="21" height="20" rx="3"/><rect x="62" y="68" width="21" height="20" rx="3"/>
 <path stroke-width="1.4" d="M47.500 73l5 5.200h-2.700v4.600h-4.600v-4.600h-2.700z"/>
-<path stroke="#5B6670" stroke-width="1.4" d="M70.600 78h3.800"/><circle stroke="#5B6670" stroke-width="1.4" cx="68.400" cy="78" r="2.200"/><circle stroke="#5B6670" stroke-width="1.4" cx="76.600" cy="78" r="2.200"/>
+<circle stroke-width="1.4" cx="72.500" cy="78" r="5.200"/><circle fill="#111111" stroke="none" cx="72.500" cy="78" r="1.700"/>
 </g></svg>
